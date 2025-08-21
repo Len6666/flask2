@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>resultado - html projeto flask</title>
+</head>
+<body>
+    <h1>dados recebidos</h1>
+    <p><strong>nome:</strong>{{nome}}</p>
+    <p><strong>idade:</strong>{{idade}}</p>
+
+    {% if idade|int >= 18  %}
+        <p>voce é maior de idade</p>
+    {% else %}
+        <p>voce é menor de idade</p>
+    {% endif %}
+
+    <a href="{{url_for('index')}}">voltar</a>
+</body>   
+</html>
